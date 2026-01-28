@@ -1,0 +1,11 @@
+id: 2c2ccc7d-e42a-4066-9b5f-6a12bdc193ab
+type: state
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    e3d5013e-2fdc-4091-a0b6-af78fd4d1539:
+      x: 87.5
+      'y': 335
+name: employee-detail
+description: detail of the employee

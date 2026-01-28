@@ -1,0 +1,22 @@
+id: 06c4c0c4-b092-4498-98ff-91bdb5cdaf3e
+type: contracts
+interactions:
+- targetId: 06415974-f627-40d8-b8ad-726b15d4727d
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    748e7c60-abb2-4125-9733-0a5d845e84af:
+      x: 1053.75
+      'y': 422
+name: Employees
+description: Description for NewContracts
+children:
+- id: 61b14e1d-cc6e-4f1d-bebc-d3354f7db9ce
+  type: dto
+- id: 6f6e6bf9-4170-4e5a-89b7-de0cf6bfe5f3
+  type: dto
+- id: 3708d2c8-7997-4556-abd0-b6397de02561
+  type: dto

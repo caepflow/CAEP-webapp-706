@@ -1,0 +1,23 @@
+id: 63d58297-3803-4ca6-b608-a262a62401c0
+type: operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    5cc23da8-50ef-49f2-8600-4425ef275a11:
+      x: 887.5
+      'y': 148
+name: delete
+description: Description for newOperation
+method: http_delete
+parameters:
+- type: uuid
+  description: New Parameter
+  annotations: []
+  name: id
+  direction: in
+- type: boolean
+  description: New Parameter
+  annotations: []
+  name: operationResult
+  direction: out

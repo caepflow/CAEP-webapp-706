@@ -1,0 +1,19 @@
+id: b171554f-465c-4bd3-8349-d3f32d8519ae
+type: controller
+interactions:
+- targetId: 7e31bae6-ce22-4c34-8168-a544cc25041b
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    ebb7f246-db2e-4112-8142-68c391d1e49c:
+      x: 140.5
+      'y': 125.5
+name: Authentication
+description: Authentication controller
+children:
+- id: 6e2ca140-d8e2-4ab1-a0cb-7848c0a94c48
+  type: operation
+version: 1

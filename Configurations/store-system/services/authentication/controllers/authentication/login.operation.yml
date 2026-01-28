@@ -1,0 +1,25 @@
+id: 6e2ca140-d8e2-4ab1-a0cb-7848c0a94c48
+type: operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    b171554f-465c-4bd3-8349-d3f32d8519ae:
+      x: 275.1731502343572
+      'y': 185.58410393171394
+name: login
+description: Login
+method: http_post
+parameters:
+- type: string
+  description: New Parameter
+  name: username
+  direction: in
+- type: string
+  description: New Parameter
+  name: passowrd
+  direction: in
+- type: OperationResult
+  description: New Parameter
+  name: result
+  direction: out

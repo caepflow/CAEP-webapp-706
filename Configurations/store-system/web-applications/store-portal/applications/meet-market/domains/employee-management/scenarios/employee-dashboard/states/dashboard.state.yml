@@ -1,0 +1,14 @@
+id: b369d2d7-25bd-4355-83c5-783ae9015846
+type: state
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    e3d5013e-2fdc-4091-a0b6-af78fd4d1539:
+      x: 87.5
+      'y': 175
+name: dashboard
+description: dashboard state
+transitions:
+- target: 2c2ccc7d-e42a-4066-9b5f-6a12bdc193ab
+  name: employee-detail

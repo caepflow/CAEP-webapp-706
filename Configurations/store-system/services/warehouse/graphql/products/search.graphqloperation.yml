@@ -1,0 +1,29 @@
+id: 4863be42-7c31-4e13-9db1-54228ffc380e
+type: graphql-operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    d0a3ea07-ee6e-4893-a849-236dc1da0a00:
+      x: 113.67246239265418
+      'y': 126.42084861991452
+name: search
+description: Description for newOperation
+method: graphql_query
+parameters:
+- description: New Parameter
+  annotations: []
+  name: id
+  direction: in
+  type: uuid
+- description: New Parameter
+  annotations: []
+  name: product
+  direction: out
+  type: Product
+- description: New Parameter
+  annotations: []
+  name: productService
+  direction: in
+  type: IProductService
+  binding: inject

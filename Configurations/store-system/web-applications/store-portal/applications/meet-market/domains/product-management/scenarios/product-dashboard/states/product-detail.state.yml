@@ -1,0 +1,14 @@
+id: 188fbfe7-f880-455f-bef3-da4eb06cdaaf
+type: state
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    ca07b841-d2f5-415c-8cc9-9825120ee698:
+      x: 313.2548309178744
+      'y': 345.048309178744
+name: product-detail
+description: Description for new-state
+transitions:
+- target: 99f1d4f3-4321-4d80-b2ab-7d67d4135a22
+  name: edit-product

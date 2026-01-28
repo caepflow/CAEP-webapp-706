@@ -1,0 +1,18 @@
+id: 335d2928-f7da-41ac-96e5-5472b69611bb
+type: models
+interactions:
+- targetId: a3312f05-a1e6-49c2-a0cb-44c9525140fb
+  type: models
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    a0d4b976-dbf0-4b34-bd06-753369adf810:
+      x: 491.75
+      'y': 926
+name: DashboardInfo
+description: Description for NewModels
+children:
+- id: ff2748c8-b900-488c-9353-020e52ef4e74
+  type: model

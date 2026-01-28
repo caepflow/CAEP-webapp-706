@@ -1,0 +1,31 @@
+id: fedf7e7b-96ae-4da6-a549-eb2d56ba1a08
+type: dto
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    7e31bae6-ce22-4c34-8168-a544cc25041b:
+      x: 137.5
+      'y': 83
+dtoType: entity
+name: LogInfo
+description: Log information
+fields:
+- type: datetime
+  description: 'TODO: ATTENZIONE NON SI PUò CHIAMARE createdAt'
+  isPublic: true
+  enumerable: true
+  name: createdAtTime
+  annotations: []
+- type: datetime
+  description: 'TODO: ATTENZIONE NON SI PUò CHIAMARE updatedAt'
+  isPublic: true
+  enumerable: true
+  name: updatedAtTime
+  annotations: []
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  name: createdBy
+  annotations: []

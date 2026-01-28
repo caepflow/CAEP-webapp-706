@@ -1,0 +1,16 @@
+id: f00be919-9d20-4b6a-a45e-3a25561d88a0
+type: data
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    ce301ece-d6b4-4da9-9da6-e73c5b8bdbfe:
+      x: 140.5
+      'y': 422
+name: WarehouseEntities
+description: Description for NewData
+children:
+- id: bb5394b6-c8c0-4588-be16-dab0a8592147
+  type: entity
+- id: b95ff0fb-5f4f-4d3a-bcca-cf83d66883ac
+  type: entity

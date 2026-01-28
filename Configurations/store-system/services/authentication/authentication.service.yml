@@ -1,0 +1,36 @@
+id: ebb7f246-db2e-4112-8142-68c391d1e49c
+type: service
+interactions:
+- targetId: 93d33f1b-ff30-4c4d-8346-ed9bfc88680c
+  type: database
+  level: container
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    2993f7f6-6c88-492b-ba84-13a71b03f7ad:
+      x: 140.5
+      'y': 674
+    a0d4b976-dbf0-4b34-bd06-753369adf810:
+      x: 1053.75
+      'y': 422
+- namespace: c4modeler
+  name: boundary
+  value:
+    x: 140.5
+    'y': 251.5
+    width: 281
+    height: 503
+name: Authentication
+target:
+  framework: net
+  version: 9
+generationMode: default
+description: Handle auth operations
+namespace: Ca.ShoppingCenter.Authentication
+children:
+- id: 7e31bae6-ce22-4c34-8168-a544cc25041b
+  type: contracts
+- id: b171554f-465c-4bd3-8349-d3f32d8519ae
+  type: controller
+disableRequiredKeyword: true

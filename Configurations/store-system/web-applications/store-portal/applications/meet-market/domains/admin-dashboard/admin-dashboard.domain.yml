@@ -1,0 +1,11 @@
+id: a784c8ca-5c28-4809-a19d-ea5df4751e0c
+type: domain
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    a0d4b976-dbf0-4b34-bd06-753369adf810:
+      x: 210.75
+      'y': 422
+name: AdminDashboard
+description: Admin dashboard

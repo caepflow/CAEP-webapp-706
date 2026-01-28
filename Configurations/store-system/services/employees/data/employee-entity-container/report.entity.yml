@@ -1,0 +1,36 @@
+id: 793b6875-ba68-4782-9d01-30c9747f1030
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    4b0a7585-c283-497c-b595-7653a82b49e2:
+      x: 612.5
+      'y': 463.5
+entityType: domain
+name: Report
+description: Description for NewEntity
+useRepository: true
+fields:
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: text
+- type: uuid
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations:
+  - name: foreign-key
+    namespace: EntityFramework
+    value: EmployeeId
+  name: employeeId
+- type: Employee
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: employee
+  isOptional: true

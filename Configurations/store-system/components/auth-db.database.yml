@@ -1,0 +1,15 @@
+id: 93d33f1b-ff30-4c4d-8346-ed9bfc88680c
+type: database
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    2993f7f6-6c88-492b-ba84-13a71b03f7ad:
+      x: 140.5
+      'y': 926
+    ebb7f246-db2e-4112-8142-68c391d1e49c:
+      x: 421.5
+      'y': 125.5
+name: AuthDb
+description: Description for NewDatabase
+provider: sqlserver

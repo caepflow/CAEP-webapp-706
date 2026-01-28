@@ -1,0 +1,20 @@
+id: d38adbc1-60b1-4a65-9703-c69c630d1c46
+type: mapping-profile
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    4936818c-8e42-44ca-9c51-1e3a92c4b64e:
+      x: 356.55997357793524
+      'y': 289.59957078494443
+name: AddressProfile
+description: Description for NewMappingProfile
+entity: 7585f8c6-d8a5-4de1-84aa-c44321ab8c53
+mappings:
+- fields: []
+  annotations: []
+  dto: 3708d2c8-7997-4556-abd0-b6397de02561
+- fields: []
+  annotations: []
+  dto: 3708d2c8-7997-4556-abd0-b6397de02561
+  reverse: true

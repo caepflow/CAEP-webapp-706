@@ -1,0 +1,17 @@
+id: 19695593-5307-48e1-9e32-d2d9554f153a
+type: method
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    c1338772-476a-4bd8-9950-2260faa4013d:
+      x: 512.5
+      'y': 95.5
+mode: async
+name: deleteAsync
+description: Description for NewMethod
+parameters:
+- type: uuid
+  description: New Method Parameter
+  name: id
+  direction: in

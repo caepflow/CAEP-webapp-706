@@ -1,0 +1,28 @@
+id: abda1b21-0c6b-47ff-a412-aa704bc2f764
+type: dto
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    7e31bae6-ce22-4c34-8168-a544cc25041b:
+      x: 512.5
+      'y': 83
+dtoType: entity
+name: OperationResult
+description: Description for NewDto
+fields:
+- type: boolean
+  description: New Field
+  isPublic: true
+  enumerable: true
+  name: success
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  name: message
+- type: LogInfo
+  description: New Field
+  isPublic: true
+  enumerable: true
+  name: info

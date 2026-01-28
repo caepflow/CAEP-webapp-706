@@ -1,0 +1,24 @@
+id: 0f2cf7fb-6834-469b-a291-165ee4f31862
+type: mapping-profile
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    e35a211a-2945-495a-af52-9b45552558cf:
+      x: 137.5
+      'y': 67.5
+name: Employee
+description: Description for NewMappingProfile
+entity: 17543431-2157-4b5a-9ed1-28e7dec39d5b
+mappings:
+- fields:
+  - source: indirizzi
+    target: addresses
+  annotations: []
+  dto: 61b14e1d-cc6e-4f1d-bebc-d3354f7db9ce
+- fields:
+  - source: addresses
+    target: indirizzi
+  annotations: []
+  dto: 61b14e1d-cc6e-4f1d-bebc-d3354f7db9ce
+  reverse: true

@@ -1,0 +1,42 @@
+id: 7585f8c6-d8a5-4de1-84aa-c44321ab8c53
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    4b0a7585-c283-497c-b595-7653a82b49e2:
+      x: 137.5
+      'y': 463.5
+entityType: domain
+name: Address
+description: Address
+useRepository: true
+fields:
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: city
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: street
+- type: uuid
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations:
+  - name: foreign-key
+    namespace: EntityFramework
+    value: EmployeeId
+  name: employeeId
+- type: Employee
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: employee
+  isOptional: true

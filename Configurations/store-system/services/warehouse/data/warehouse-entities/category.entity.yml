@@ -1,0 +1,25 @@
+id: b95ff0fb-5f4f-4d3a-bcca-cf83d66883ac
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    f00be919-9d20-4b6a-a45e-3a25561d88a0:
+      x: 512.5
+      'y': 106
+entityType: enum
+name: Category
+description: Description for NewEntity
+enumeratorList:
+- description: New Enum Identifier
+  annotations: []
+  name: Tech
+- description: New Enum Identifier
+  annotations: []
+  name: Garden
+- description: New Enum Identifier
+  annotations: []
+  name: Food
+- description: New Enum Identifier
+  annotations: []
+  name: Clothes

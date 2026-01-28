@@ -1,0 +1,47 @@
+id: a0d4b976-dbf0-4b34-bd06-753369adf810
+type: web-application
+interactions:
+- targetId: f0320555-26ac-413d-a3cb-78c06cd08ae5
+  type: gateway
+  level: container
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    2993f7f6-6c88-492b-ba84-13a71b03f7ad:
+      x: 421.5
+      'y': 81
+- namespace: c4modeler
+  name: boundary
+  value:
+    x: 318.3299362310938
+    'y': 590.4567636776659
+    width: 954
+    height: 1295
+prefix: app
+author: CodeArchitects
+target: angular@19
+architecture: single-page-application
+strict: false
+port: 4200
+name: StorePortal
+description: Web application for the store
+children:
+- id: ad074c4a-2b96-40ce-b16f-ae2d2b7284e3
+  type: application
+- id: 6f970339-b36c-4f1f-bed5-1fbae24f3bce
+  type: domain
+- id: e3d5013e-2fdc-4091-a0b6-af78fd4d1539
+  type: scenario
+- id: a784c8ca-5c28-4809-a19d-ea5df4751e0c
+  type: domain
+- id: a79c73c8-c4b2-45cb-8fdf-637c1730914b
+  type: domain
+- id: ca07b841-d2f5-415c-8cc9-9825120ee698
+  type: scenario
+- id: a3312f05-a1e6-49c2-a0cb-44c9525140fb
+  type: models
+- id: 335d2928-f7da-41ac-96e5-5472b69611bb
+  type: models
+- id: 70a54f5a-f422-46d0-8041-047aee94b6aa
+  type: payload

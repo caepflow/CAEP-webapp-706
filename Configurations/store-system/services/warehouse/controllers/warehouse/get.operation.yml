@@ -1,0 +1,19 @@
+id: fc9e0612-9c87-4250-ae70-0f6f1a46079a
+type: operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    5cc23da8-50ef-49f2-8600-4425ef275a11:
+      x: 1262.5
+      'y': 148
+name: get
+description: Description for newOperation
+method: http_get
+parameters:
+- type: Product
+  description: New Parameter
+  annotations: []
+  name: products
+  direction: out
+  isArray: true

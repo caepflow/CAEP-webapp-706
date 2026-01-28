@@ -1,0 +1,31 @@
+id: 3708d2c8-7997-4556-abd0-b6397de02561
+type: dto
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    06c4c0c4-b092-4498-98ff-91bdb5cdaf3e:
+      x: 887.5
+      'y': 118
+dtoType: entity
+name: Adress
+description: Indirizzi
+fields:
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: city
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: street
+- type: uuid
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: employeeId

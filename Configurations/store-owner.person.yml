@@ -1,0 +1,24 @@
+id: f936a517-c21a-43a3-9cae-80f4a9aa9310
+type: person
+interactions:
+- targetId: 2993f7f6-6c88-492b-ba84-13a71b03f7ad
+  type: software-system
+  level: context
+- targetId: a0d4b976-dbf0-4b34-bd06-753369adf810
+  type: web-application
+  level: container
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    caep-v6:
+      x: 90.5
+      'y': 58.5
+    2993f7f6-6c88-492b-ba84-13a71b03f7ad:
+      x: 421.5
+      'y': 58.5
+    a0d4b976-dbf0-4b34-bd06-753369adf810:
+      x: 1276.75
+      'y': 125.5
+name: StoreOwner
+description: The owner of the store

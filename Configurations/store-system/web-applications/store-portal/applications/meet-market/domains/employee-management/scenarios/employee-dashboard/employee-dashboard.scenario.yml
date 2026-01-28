@@ -1,0 +1,24 @@
+id: e3d5013e-2fdc-4091-a0b6-af78fd4d1539
+type: scenario
+interactions:
+- targetId: 335d2928-f7da-41ac-96e5-5472b69611bb
+  type: models
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    a0d4b976-dbf0-4b34-bd06-753369adf810:
+      x: 491.75
+      'y': 674
+name: EmployeeDashboard
+description: Dashboard of the employee
+children:
+- id: b0bfb77b-071e-4cd4-9ecc-ceda7ddbc51d
+  type: state
+- id: b369d2d7-25bd-4355-83c5-783ae9015846
+  type: state
+- id: 2c2ccc7d-e42a-4066-9b5f-6a12bdc193ab
+  type: state
+payloads:
+- EmployeeDashboard

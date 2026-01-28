@@ -1,0 +1,25 @@
+id: d613e403-5c5e-49d4-8c7f-0d62d811f685
+type: dto
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    13695d33-c342-4ef8-94e0-c11ae4d42e34:
+      x: 512.5
+      'y': 118
+dtoType: enum
+name: Category
+description: Description for NewDto
+enumeratorList:
+- description: New Enum Identifier
+  annotations: []
+  name: Tech
+- description: New Enum Identifier
+  annotations: []
+  name: Garden
+- description: New Enum Identifier
+  annotations: []
+  name: Food
+- description: New Enum Identifier
+  annotations: []
+  name: Clothes

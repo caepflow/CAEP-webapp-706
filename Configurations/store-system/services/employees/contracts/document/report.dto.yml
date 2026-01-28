@@ -1,0 +1,25 @@
+id: 0fbd3df9-ba26-47de-bf00-520ca4f4fcdd
+type: dto
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    06415974-f627-40d8-b8ad-726b15d4727d:
+      x: 495.4704519820601
+      'y': 145.00264847165985
+dtoType: entity
+name: Report
+description: Description for NewDto
+fields:
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: text
+- type: uuid
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: employeeId

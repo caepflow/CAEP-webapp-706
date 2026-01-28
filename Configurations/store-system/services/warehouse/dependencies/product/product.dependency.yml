@@ -1,0 +1,27 @@
+id: c1338772-476a-4bd8-9950-2260faa4013d
+type: dependency
+interactions:
+- targetId: 13695d33-c342-4ef8-94e0-c11ae4d42e34
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    ce301ece-d6b4-4da9-9da6-e73c5b8bdbfe:
+      x: 1264.5
+      'y': 125.5
+lifetime: Scoped
+name: Product
+description: Description for NewDependency
+children:
+- id: 797e4cff-3632-443b-b502-341ea8e14c27
+  type: method
+- id: 19695593-5307-48e1-9e32-d2d9554f153a
+  type: method
+- id: 13419d46-d005-4b71-b09b-fdcfc490a42b
+  type: method
+- id: 4b5758d3-8ee5-4afd-9fc0-9b9d1200023b
+  type: method
+- id: bdfd56e8-6cc1-47f3-885e-e6f9579941d7
+  type: method

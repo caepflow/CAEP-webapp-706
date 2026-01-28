@@ -1,0 +1,18 @@
+id: d752b5a7-6401-4425-939e-95c7cae61cad
+type: web-socket-hub
+interactions:
+- targetId: 13695d33-c342-4ef8-94e0-c11ae4d42e34
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    ce301ece-d6b4-4da9-9da6-e73c5b8bdbfe:
+      x: 983.5
+      'y': 125.5
+name: SellManagement
+description: Description for NewWebSocketHub
+children:
+- id: 5e9f3df9-ebd2-4ad6-98fa-e7b07d82d792
+  type: web-socket-operation
